@@ -1,0 +1,7 @@
+node_modules/
+backend/venv/
+__pycache__/
+*.pyc
+backend/.env
+backend/dream_breaker.db
+frontend/dist/
